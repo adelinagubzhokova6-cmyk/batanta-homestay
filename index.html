@@ -3,177 +3,57 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Batanta Dive Resort — отель и дайвинг-центр</title>
+<title>Batanta Homestay — бунгало на воде и дайвинг</title>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: 'Manrope', system-ui, sans-serif;
-    background: #dfe9e6;
-    color: #12302c;
-    line-height: 1.5;
-    padding: 24px;
-  }
+  body { font-family: 'Manrope', system-ui, sans-serif; background: #dfe9e6; color: #12302c; line-height: 1.5; padding: 24px; }
   .wrap { max-width: 1200px; margin: 0 auto; }
-  .block {
-    border-radius: 32px;
-    overflow: hidden;
-    margin-bottom: 24px;
-    position: relative;
-  }
-
-  /* HERO */
+  .block { border-radius: 32px; overflow: hidden; margin-bottom: 24px; position: relative; }
   .hero {
     min-height: 660px;
-    background:
-      linear-gradient(180deg, rgba(6,35,45,0.20) 0%, rgba(6,35,45,0.75) 100%),
-      url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1600&q=80') center/cover;
-    color: white;
-    padding: 48px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    background: linear-gradient(180deg, rgba(6,35,45,0.25) 0%, rgba(6,35,45,0.80) 100%), url('hotel.png') center/cover;
+    background-color: #0f3b4c; color: white; padding: 48px;
+    display: flex; flex-direction: column; justify-content: space-between;
   }
-  .hero-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-weight: 600;
-    letter-spacing: 0.5px;
-    font-size: 0.9rem;
-  }
+  .hero-top { display: flex; justify-content: space-between; align-items: center; font-weight: 600; letter-spacing: 0.5px; font-size: 0.9rem; }
   .hero-title { text-align: center; margin: 36px 0; }
-  .hero-title .small {
-    font-size: 1rem; opacity: 0.9; display: block; margin-bottom: 10px;
-  }
-  .hero-title h1 {
-    font-size: clamp(2.4rem, 9vw, 7rem);
-    font-weight: 800;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    line-height: 1;
-  }
-  .glass-row {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-  }
-  .glass {
-    background: rgba(255,255,255,0.15);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255,255,255,0.25);
-    border-radius: 24px;
-    padding: 24px;
-  }
+  .hero-title .small { font-size: 1rem; opacity: 0.9; display: block; margin-bottom: 10px; }
+  .hero-title h1 { font-size: clamp(2.4rem, 9vw, 7rem); font-weight: 800; letter-spacing: 3px; text-transform: uppercase; line-height: 1; }
+  .glass-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .glass { background: rgba(255,255,255,0.15); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.25); border-radius: 24px; padding: 24px; }
   .glass h3 { font-size: 1.15rem; margin-bottom: 8px; }
   .glass p { font-size: 0.88rem; opacity: 0.92; }
-
-  .two-col {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-  }
-  .card-light {
-    background: #f7faf9;
-    border-radius: 32px;
-    padding: 36px;
-  }
-  .card-dark {
-    background: #103a36;
-    color: white;
-    border-radius: 32px;
-    padding: 36px;
-  }
-  .tag {
-    display: inline-block;
-    background: #e3efec;
-    border-radius: 999px;
-    padding: 6px 14px;
-    font-size: 0.75rem;
-    font-weight: 600;
-    margin-bottom: 12px;
-  }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .card-light { background: #f7faf9; border-radius: 32px; padding: 36px; }
+  .card-dark { background: #103a36; color: white; border-radius: 32px; padding: 36px; }
+  .tag { display: inline-block; background: #e3efec; border-radius: 999px; padding: 6px 14px; font-size: 0.75rem; font-weight: 600; margin-bottom: 12px; }
   .tag.dark { background: rgba(255,255,255,0.12); color: #fff; }
   h2.sec { font-size: 1.6rem; margin-bottom: 8px; }
-
-  /* Снаряжение */
-  .gear-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-    margin-top: 20px;
-  }
-  .gear {
-    background: #eaf3f0;
-    border-radius: 16px;
-    padding: 16px;
-  }
+  .gear-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 20px; }
+  .gear { background: #eaf3f0; border-radius: 16px; padding: 16px; }
   .gear h4 { font-size: 0.92rem; margin-bottom: 4px; }
   .gear p { font-size: 0.78rem; color: #4b6b66; }
-
-  /* Активности */
-  .act-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    margin-top: 20px;
-  }
-  .act {
-    border-radius: 20px;
-    overflow: hidden;
-    background: #0b2a26;
-    color: white;
-    position: relative;
-    min-height: 210px;
-    display: flex;
-    align-items: flex-end;
-  }
-  .act .bg {
-    position: absolute; inset: 0;
-    background-size: cover;
-    background-position: center;
-    opacity: 0.55;
-  }
-  .act .bg::after {
-    content: ''; position: absolute; inset: 0;
-    background: linear-gradient(180deg, transparent 30%, rgba(0,0,0,0.85) 100%);
-  }
+  .act-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 20px; }
+  .act { border-radius: 20px; overflow: hidden; background: #0b2a26; color: white; position: relative; min-height: 210px; display: flex; align-items: flex-end; }
+  .act .bg { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0.6; background-color: #143f3a; }
+  .act .bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, rgba(0,0,0,0.85) 100%); }
   .act .txt { position: relative; padding: 18px; }
   .act h4 { font-size: 1rem; margin-bottom: 4px; }
   .act p { font-size: 0.75rem; opacity: 0.85; }
-
-  /* Отель */
-  .feat-row {
-    display: flex; justify-content: space-between; align-items: flex-start;
-    gap: 16px; padding: 14px 0;
-    border-bottom: 1px solid rgba(0,0,0,0.08);
-  }
+  .feat-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(0,0,0,0.08); }
   .feat-row:last-child { border-bottom: none; }
   .feat-row h4 { font-size: 0.95rem; }
   .feat-row p { font-size: 0.78rem; color: #4b6b66; }
   .num { font-weight: 800; color: #1f6f63; font-size: 0.9rem; }
-
   .big-stat { font-size: 3.5rem; font-weight: 800; color: #1f6f63; line-height: 1; }
   .big-stat small { display: block; font-size: 0.75rem; color: #12302c; font-weight: 600; }
-
-  /* CTA */
-  .cta {
-    background: #103a36; color: white;
-    border-radius: 32px; padding: 56px 36px;
-    text-align: center; margin-bottom: 24px;
-  }
+  .cta { background: #103a36; color: white; border-radius: 32px; padding: 56px 36px; text-align: center; margin-bottom: 24px; }
   .cta h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); margin-bottom: 12px; }
   .cta p { opacity: 0.85; margin-bottom: 28px; }
-  .btn {
-    display: inline-block; background: #9fe3d3; color: #103a36;
-    padding: 16px 40px; border-radius: 999px;
-    font-weight: 800; text-decoration: none; transition: transform 0.2s;
-  }
+  .btn { display: inline-block; background: #9fe3d3; color: #103a36; padding: 16px 40px; border-radius: 999px; font-weight: 800; text-decoration: none; transition: transform 0.2s; }
   .btn:hover { transform: translateY(-3px); }
-
   footer { text-align: center; color: #4b6b66; font-size: 0.85rem; padding: 16px 0 8px; }
-
   @media (max-width: 860px) {
     body { padding: 12px; }
     .hero { padding: 28px; min-height: 560px; }
@@ -185,131 +65,98 @@
 <body>
 <div class="wrap">
 
-  <!-- HERO -->
   <section class="block hero">
     <div class="hero-top">
-      <span>BATANTA DIVE RESORT</span>
-      <span>Раджа-Ампат · Индонезия</span>
+      <span>BATANTA HOMESTAY</span>
+      <span>Раджа-Ампат · Дикий остров</span>
     </div>
     <div class="hero-title">
-      <span class="small">Отель и дайвинг-центр на острове</span>
+      <span class="small">Бунгало на воде и дайвинг-центр</span>
       <h1>Батанта</h1>
     </div>
     <div class="glass-row">
-      <div class="glass">
-        <h3>Скуба-дайвинг</h3>
-        <p>Рифы, стены и манты — погружения для новичков и профи.</p>
-      </div>
-      <div class="glass">
-        <h3>Уютный отель</h3>
-        <p>Домики у воды, тишина джунглей и вид на океан.</p>
-      </div>
-      <div class="glass">
-        <h3>Приключения</h3>
-        <p>Водопад, райские птицы, соседние острова и Пьянемо.</p>
-      </div>
+      <div class="glass"><h3>Скуба-дайвинг</h3><p>Рифы, стены и манты — для новичков и опытных.</p></div>
+      <div class="glass"><h3>Бунгало на воде</h3><p>Уютные бунгало прямо у океана, джунгли и тишина.</p></div>
+      <div class="glass"><h3>Настоящие приключения</h3><p>Водопад, райские птицы, дикие острова и Пианемо.</p></div>
     </div>
   </section>
 
-  <!-- ДАЙВИНГ + СНАРЯЖЕНИЕ -->
   <div class="two-col">
     <section class="card-light">
       <span class="tag">Дайвинг-центр</span>
       <h2 class="sec">Погружения и снаряжение</h2>
-      <p style="font-size:0.85rem; color:#4b6b66;">Профессиональные гиды, полный комплект снаряжения и безопасность на первом месте.</p>
-
+      <p style="font-size:0.85rem; color:#4b6b66;">Опытные местные гиды, полный комплект снаряжения, безопасность.</p>
       <div class="gear-grid">
-        <div class="gear"><h4>Гидрокостюмы</h4><p>3 мм и 5 мм под воду и сезоны.</p></div>
-        <div class="gear"><h4>Маски и трубки</h4><p>Размеры для взрослых и детей.</p></div>
-        <div class="gear"><h4>Газовые баллоны</h4><p>Стандарт 12 л, кислород и воздух.</p></div>
+        <div class="gear"><h4>Гидрокостюмы</h4><p>Под воду и сезоны.</p></div>
+        <div class="gear"><h4>Маски и трубки</h4><p>Для взрослых и детей.</p></div>
+        <div class="gear"><h4>Газовые баллоны</h4><p>Стандарт 12 л, воздух.</p></div>
         <div class="gear"><h4>Ласты</h4><p>Открытые и закрытые пятки.</p></div>
         <div class="gear"><h4>BCD и регуляторы</h4><p>Обслуживание после каждой серии.</p></div>
-        <div class="gear"><h4>Компьютеры</h4><p>Прокат и обучение работе с ним.</p></div>
+        <div class="gear"><h4>Компьютеры</h4><p>Прокат и обучение.</p></div>
       </div>
     </section>
 
     <section class="card-dark">
       <span class="tag dark">Чем заняться</span>
       <h2 class="sec">Активности с нашим центром</h2>
-      <p style="font-size:0.85rem; opacity:0.8;">Выбирайте программу — остальное организуем сами.</p>
-
+      <p style="font-size:0.85rem; opacity:0.8;">Выбирайте программу — остальное организуем.</p>
       <div class="act-grid" style="grid-template-columns:1fr;">
         <div class="act" style="min-height:90px;">
-          <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?auto=format&fit=crop&w=800&q=60')"></div>
-          <div class="txt"><h4>Скуба-дайвинг</h4><p>Погружения с инструктором и без, от 12 м до стен Раджа-Ампат.</p></div>
-        </div>
-        <div class="act" style="min-height:90px;">
-          <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1560275619-4662e36fa65c?auto=format&fit=crop&w=800&q=60')"></div>
-          <div class="txt"><h4>Дайвинг-снаряжение</h4><p>Аренда всего комплекта: костюмы, маски, баллоны, ласты.</p></div>
+          <div class="bg" style="background-image:url('dive.jpg')"></div>
+          <div class="txt"><h4>Скуба-дайвинг</h4><p>Погружения с инструктором и без, рифы и стены Раджа-Ампат.</p></div>
         </div>
       </div>
     </section>
   </div>
 
-  <!-- АКТИВНОСТИ С ФОТО -->
   <section class="card-light" style="margin-bottom:24px;">
     <span class="tag">Экскурсии</span>
     <h2 class="sec">Куда поехать с Батанты</h2>
     <p style="font-size:0.85rem; color:#4b6b66;">Организуем поездки и походы — от рассвета до заката.</p>
-
     <div class="act-grid">
       <div class="act">
-        <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=800&q=60')"></div>
+        <div class="bg" style="background-image:url('1798491686161.png')"></div>
         <div class="txt"><h4>Batanta Waterfall</h4><p>Водопад в джунглях и купание в прохладной воде.</p></div>
       </div>
       <div class="act">
-        <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=800&q=60')"></div>
-        <div class="txt"><h4>Райская птица на рассвете</h4><p>Поход к токовищу с гидом до восхода солнца.</p></div>
+        <div class="bg" style="background-image:url('bird.jpg')"></div>
+        <div class="txt"><h4>Райская птица на рассвете</h4><p>Поход к токовищу с гидом до восхода.</p></div>
       </div>
       <div class="act">
-        <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60')"></div>
-        <div class="txt"><h4>Даян / Вай / Соронг</h4><p>Однодневная поездка по соседним островам и город Соронг.</p></div>
+        <div class="bg" style="background-image:url('IMG_20261228_23...jpg')"></div>
+        <div class="txt"><h4>Даян / Вай / Соронг</h4><p>Однодневная поездка по соседним островам.</p></div>
       </div>
       <div class="act">
-        <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=800&q=60')"></div>
-        <div class="txt"><h4>Пианемо</h4><p>Поездка на остров Пианемо: пляжи и снорклинг.</p></div>
+        <div class="bg" style="background-image:url('pianemo.jpg')"></div>
+        <div class="txt"><h4>Пианемо</h4><p>Поездка на Пианемо: пляжи и снорклинг.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- ОТЕЛЬ -->
   <section class="card-light" style="margin-bottom:24px;">
     <div class="two-col" style="gap:36px;">
       <div>
-        <span class="tag">Отель</span>
-        <h2 class="sec">Комфорт в сердце джунглей</h2>
-        <div class="big-stat" style="margin:16px 0;">12<small>домиков у воды</small></div>
-        <p style="font-size:0.85rem; color:#4b6b66;">Завтрак, вентилятор или кондиционер, горячий душ, веранда с видом на океан.</p>
+        <span class="tag">Проживание</span>
+        <h2 class="sec">Бунгало на воде</h2>
+        <div class="big-stat" style="margin:16px 0;">12<small>бунгало у океана</small></div>
+        <p style="font-size:0.85rem; color:#4b6b66;">Никаких кондиционеров и пафоса — только шум прибоя, прохлада джунглей и вид на океан. Горячий душ, простая мебель, гамаки.</p>
       </div>
       <div>
-        <div class="feat-row">
-          <div><h4>Домики</h4><p>Двухместные и семейные, с террасой.</p></div>
-          <span class="num">01</span>
-        </div>
-        <div class="feat-row">
-          <div><h4>Питание</h4><p>Завтрак включён, ужин по меню из местных продуктов.</p></div>
-          <span class="num">02</span>
-        </div>
-        <div class="feat-row">
-          <div><h4>Трансфер</h4><p>Встреча в Соронге и лодка до Батанты.</p></div>
-          <span class="num">03</span>
-        </div>
-        <div class="feat-row">
-          <div><h4>Пакеты</h4><p>Отель + дайвинг + экскурсии — одним бронированием.</p></div>
-          <span class="num">04</span>
-        </div>
+        <div class="feat-row"><div><h4>Бунгало</h4><p>Двухместные и семейные, прямо у воды.</p></div><span class="num">01</span></div>
+        <div class="feat-row"><div><h4>Питание</h4><p>Завтрак включён, ужин из местных продуктов.</p></div><span class="num">02</span></div>
+        <div class="feat-row"><div><h4>Трансфер</h4><p>Встреча в Соронге и лодка до Батанты.</p></div><span class="num">03</span></div>
+        <div class="feat-row"><div><h4>Пакеты</h4><p>Бунгало + дайвинг + экскурсии — одним бронированием.</p></div><span class="num">04</span></div>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
   <section class="cta">
     <h2>Забронировать активности</h2>
-    <p>Напишите нам даты и программу — подтвердим и подготовим снаряжение.</p>
-    <a href="mailto:hello@batantadive.example" class="btn">Написать в дайвинг-центр</a>
+    <p>Напишите даты и программу — подтвердим и подготовим снаряжение.</p>
+    <a href="mailto:hello@batanta.example" class="btn">Написать в дайвинг-центр</a>
   </section>
 
-  <footer>© 2025 Batanta Dive Resort · Раджа-Ампат</footer>
+  <footer>© 2025 Batanta Homestay · Раджа-Ампат</footer>
 </div>
 </body>
 </html>
